@@ -9,7 +9,7 @@ I build modern web applications with a focus on seamless payment experiences and
 Frontend: Next.js · React · Tailwind CSS · TypeScript  
 Backend: Node.js · Express · MongoDB · PostgreSQL  
 Tools: Git · Vercel · Netlify · Render · Postman
-**CMS:** WordPress · WooCommerce · PHP
+CMS: WordPress · WooCommerce · PHP
 
 ### Featured Projects
 
