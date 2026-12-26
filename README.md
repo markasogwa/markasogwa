@@ -1,3 +1,16 @@
+# Hi, I'm Mark Asogwa 👋
+
+## Full-Stack Developer | JavaScript & Node.js
+
+I build modern web applications with a focus on seamless payment experiences and user-centric design.
+
+### Tech Stack
+
+Frontend: Next.js · React · Tailwind CSS · TypeScript  
+Backend: Node.js · Express · MongoDB · PostgreSQL  
+Tools: Git · Vercel · Netlify · Render · Postman
+**CMS:** WordPress · WooCommerce · PHP
+
 ### Featured Projects
 
 #### [GTM Pay - VTU Digital Services Platform](https://gtm-pay.netlify.app)
@@ -30,8 +43,7 @@ Search, save and review movies in real time
 
 ### GitHub Stats
 
-<!-- If above doesn't work, this usually does -->
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=markasogwa&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com/?user=markasogwa&theme=radical)
 
 ### Connect With Me
 
